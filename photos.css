@@ -1,0 +1,127 @@
+/* =================================================== */
+/*                    S E C T I O N                    */
+/* =================================================== */
+  .section-photos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-top: 80px;
+    background-color: #f9f9f9;
+    overflow: hidden;
+  }
+
+
+/* =================================================== */
+/*                  C A R O U S E L                    */
+/* =================================================== */
+
+    /* ------------ L a y o u t ----------- */
+      .carousel {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        overflow: visible;
+      }
+
+    /* -------- I m a g e   S i z e -------- */
+      #img-prev,
+      #img-curr,
+      #img-next {
+        width: 350px;
+        height: 450px;
+        object-fit: cover;
+        display: block;
+      }
+
+    /* ----------- B u t t o n s ----------- */
+      #lft-arrow,
+      #rgt-arrow {
+        border: none;
+        background: none;
+        cursor: pointer;
+        color: #f19459;
+      }
+    
+    /* ---------- B & W  S t y l e ---------- */
+      #img-prev,
+      #img-next {
+        filter: grayscale(100%) brightness(30%) blur(0.5px);
+      }
+
+      #img-curr {
+        filter: brightness(85%);
+      }
+    
+
+    /* --------------------------------------- */  
+    /*        T E X T   I N   I M A G E        */
+    /* --------------------------------------- */   
+      #img-curr-box{
+        position: relative;
+        display: inline-block;
+      }
+
+      #img-text {
+        text-align: center;
+        margin-top: 30px;
+      }
+
+      #img-subtitle{
+        font-family: "Tahoma", sans-serif;
+        font-size: 12px;
+        letter-spacing: 3px;
+        color: #434343;
+        margin-top: 5px;
+      }
+
+      #img-name{
+        font-family: "Old Standard TT", serif;
+        font-size: 24px;
+        color: #575757;
+        margin-top: 20px;
+      }
+
+      #img-line{
+        width: 50px;
+        height: 1px;
+        background-color: #dc7e43;
+        margin: -10px auto 0 auto;
+      }
+
+    /* --------------------------------------- */  
+    /*                H E A R T                */
+    /* --------------------------------------- */    
+
+    /* ---------- Button ---------- */
+      #heart-icon {
+        position: absolute;
+        bottom: 30px;
+        width: 100%;
+        text-align: center;
+        cursor: pointer;
+        color: #dc7e43;
+        font-size: 20px;
+      }
+
+      #like-count {
+        display: none;
+      }
+    
+    /* ---------- Total Likes ---------- */
+      #total-likes {
+          position: absolute;
+          top: 120px;
+          right: 160px;
+          font-family: "Tahoma", sans-serif;
+          font-weight: 300;
+          font-size: 12px;
+          color: #ec9c6a;
+          letter-spacing: 2px;
+      }
+
+      #total-likes i {
+          margin-right: 2px;
+      }

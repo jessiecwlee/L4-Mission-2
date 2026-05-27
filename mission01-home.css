@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: #ec9c6a;
+  text-decoration: none;
+}
+
+/* ====================== NAV BAR ====================== */
+.navbar {
+  font-family: "Tahoma", sans-serif;
+  display: flex;
+  background-color: white;
+  justify-content: flex-end;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar a {
+  color: #545454;
+  padding: 20px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.navbar a:hover {
+  color: #ec9c6a;
+}
+
+/* ================ BODY CONTAINER ================ */
+.main {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* ================ LEFT SECTION ================ */
+.left {
+  flex-basis: 35%;
+  background-color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 250px;   
+}
+
+.left h1 {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-size: 50px;
+  padding: 0 0 0 70px;
+  margin: 0 0 40px 0;
+  text-align: left;
+}
+
+.left p {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  padding: 0 30px 0 73px;
+  margin: 0 0 30px 0;
+  line-height: 1.7;
+  text-align: left;
+}
+
+/* ================ HOME ICONS ================ */
+.home-icons {
+  padding-left: 70px;
+  display: flex;
+  gap: 15px;
+}
+
+.left i {
+  color: #333333;
+}
+
+.left i:hover {
+  color: #ec9c6a;
+}
+
+/* ================ RIGHT SECTION (HOME) ================ */
+#right-home {
+  width: 65%;
+  background-image: url("images/kongshiru1.jpg");
+  min-height: 100vh;
+  background-size: 95%;
+  background-repeat: no-repeat;
+  background-position: left 120%;
+  position: sticky;
+  top: 0;
+}

@@ -1,0 +1,67 @@
+
+/* ========================================================= */
+/*                   S E N D   M E S S A G E                 */
+/* ========================================================= */
+
+fieldset {
+  border: none;
+}
+
+label {
+  font-family: "Quicksand", sans-serif;
+  font-size: 14px;
+  padding: 0 30px 0 55px;
+  color: #ec9c6a;
+  display: block;
+}
+
+textarea {
+  border: 1px solid #ec9c6a;
+  padding: 10px;
+  margin-left: 55px;
+  color: #333333;
+}
+
+textarea:focus {
+  outline: none;
+  border: 1px solid #ec9c6a;
+}
+
+input[type="submit"] {
+  background-color: #ec9c6a;
+  color: white;
+  border: none;
+  padding: 5px;
+  width: 20%;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  text-align: center;
+  margin-left: 55px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #ef8a4b;
+  color: white;
+}
+
+/* ========================================================= */
+/*                   RIGHT SECTION (CONTACT)                 */
+/* ========================================================= */
+
+#right-contact {
+  width: 65%;
+  min-height: 100vh;
+  opacity: 70%;
+}
+
+#right-contact img {
+  width: 95%;
+  height: auto;
+  margin-top: -100px;
+}
+
+.section-contact {
+  overflow: hidden;
+}

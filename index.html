@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!------------------- T i t l e ------------------->
+    <title>Kong & Shiru</title>
+
+  <!------------- J a v a s c r i p t --------------->
+    <script src="script.js" defer></script>
+
+   <!-------------------- C S S ---------------------->
+    <link rel="stylesheet" href="mission01-home.css">
+    <link rel="stylesheet" href="photos.css">
+    <link rel="stylesheet" href="mission01-contact.css">
+
+  <!------------- G o o g l e   F o n t --------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Instrument+Serif:ital@0;1&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+
+  <!------------ F o n t   A w e s o m e -------------->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+   <!----------- S t y l e : Scroll & Viewport Height ---------->
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .section-home,
+      .section-photos,
+      .section-contact {
+        min-height: 100vh;
+      }
+    </style>
+
+</head>
+<body>
+
+  <!-- ==================== N A V I G A T I O N   B A R ===================== -->
+    <nav class="navbar">
+      <a href="#home" id="nav-home">Home</a>
+      <a href="#photos" id="nav-photos">Photos</a>
+      <a href="https://www.instagram.com/kongnshiru/" target="_blank">Instagram</a>
+      <a href="#contact" id="nav-contact">Contact</a>
+    </nav>
+
+  
+  <!-- ======================= H O M E   S E C T I O N ====================== -->
+    <section id="home" class="section-home">
+      <main class="main">
+
+      <!------------ L E F T   S E C T I O N -------------->
+        <div class="left">
+          <h1>Kong & Shiru</h1>
+          <p>Kong is a tiny but mighty 11-year-old Poodle mix. Shiru is a speedy yet weepy 5-year-old rescued dog.
+            They have begun a new chapter in New Zealand, where each day unfolds in its own blend of adventure, mischief, and the quiet embrace of nature.</p>
+          <div class="home-icons">
+            <a href="https://www.instagram.com/kongnshiru" target="_blank">
+              <i class="fa-brands fa-instagram fa-2xl"></i>
+            </a>
+            <a href="#contact">
+              <i class="fa-regular fa-envelope fa-2xl"></i>
+            </a>
+          </div>
+        </div>
+
+      <!------------ R I G H T   S E C T I O N -------------->
+      <div id="right-home"></div>
+
+      </main>
+    </section>
+
+  <!-- ==================== P H O T O   S E C T I O N ===================== -->
+    <section id="photos" class="section-photos">
+
+      <!------- Total Image Likes Count ------->
+       <div id="total-likes" style="display: none;">
+          total <i class="fa-solid fa-heart"></i>
+          <span id="total-like-count">0</span>
+       </div>
+      
+       <!----------------- C A R O U S E L ------------------>
+        <div class="carousel">
+
+          <!-------- Left Arrow & Previous Image --------->
+            <button id="lft-arrow"><i class="fa-solid fa-chevron-left fa-3x"></i></button>
+            <img id="img-prev" src="images/image6.jpg">
+
+          <!-------- Current Image & Like Button --------->
+            <div id="img-curr-box">
+                <img id="img-curr" src="images/image1.jpg">
+                <span id="heart-icon" onclick="likeImage()"><i class="fa-regular fa-heart"></i></span>
+                <span id="like-count">0</span> 
+            </div>
+
+          <!--------- Right Arrow & Next Image ---------->
+            <img id="img-next" src="images/image2.jpg">
+            <button id="rgt-arrow"><i class="fa-solid fa-chevron-right fa-3x"></i></button>
+        
+        </div>
+
+        <!------------- Image Title & Text ------------->
+          <div id="img-text">
+              <p id="img-subtitle">Shiru</p>
+              <p id="img-name">Orakei Sunset</p>
+              <div id="img-line"></div>
+          </div>
+
+    </section>
+  
+
+
+
+  <!-- ====================  C O N T A C T   S E C T I O N =================== -->
+  <section id="contact" class="section-contact">
+    <main class="main">
+
+      <!---------------- L E F T -------------->
+      <div class="left">
+        <h1>Kong & Shiru</h1>
+        <form action="mailto:chowonl@missionreadyhq.com" method="post" autocomplete="on" enctype="text/plain">
+          <fieldset>
+            <label>Message:</label>
+            <br><br>
+            <textarea name="message" rows="10" cols="35" placeholder="Hi Kong & Shiru!"></textarea>
+            <br><br>
+            <input type="submit" value="Send" />
+          </fieldset>
+        </form>
+      </div>
+
+      <!---------------- RIGHT ---------------->
+      <div id="right-contact">
+        <img src="images/kongshiru1.jpg" alt="Kong and Shiru">
+      </div>
+
+    </main>
+  </section>
+
+</body>
+</html>
